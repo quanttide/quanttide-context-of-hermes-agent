@@ -3,13 +3,17 @@
 ## 先定目录
 
 - 给 agent 的口径 → `profile`
-- 意义 → `brochure`
+- 意义 → `essay`
 - 案例 → `gallery`
 - 业务事实 → `handbook`
 - 概念与不变式 → `specification/<域>`
 - 草稿 → `context`
 
 写东西前先定目录。
+
+## 交付
+
+- 外发物一次完备（二维码/https、入口随件）；遗漏物立即固化进模板/脚本。
 
 ## 汇报纪律
 
